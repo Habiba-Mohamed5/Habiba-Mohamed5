@@ -48,7 +48,6 @@ I took first place at the AI Clinical Decision Support hackathon with CardioOS, 
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-## Experience
 
 ## Projects
 
@@ -63,7 +62,6 @@ I took first place at the AI Clinical Decision Support hackathon with CardioOS, 
 - **Parabank QA Testing** - automated test suite
 - **Shopify and custom-coded client websites** - stores and sites built for clients
 
-## Certifications
 
 ## Competitions and Hackathons
 
@@ -78,10 +76,10 @@ Bachelor of Artificial Intelligence, Egyptian Russian University, expected 2027
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Habiba-Mohamed5&show_icons=true&theme=dark)
+![GitHub profile summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Habiba-Mohamed5&theme=github_dark)
+
+![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Habiba-Mohamed5&theme=github_dark)
 
 ![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=Habiba-Mohamed5&theme=dark)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Habiba-Mohamed5&layout=compact&theme=dark)
 
 </div>
