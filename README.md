@@ -78,13 +78,16 @@ Bachelor of Artificial Intelligence, Egyptian Russian University, expected 2027
 
 ![Contributions in the last year](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Habiba-Mohamed5&theme=github_dark)
 
-![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Habiba-Mohamed5&theme=github_dark)
-
-![Commits by day and hour](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Habiba-Mohamed5&theme=github_dark&utcOffset=2)
-
-![Top languages by repo](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Habiba-Mohamed5&theme=github_dark)
-
-![Top languages by commit](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Habiba-Mohamed5&theme=github_dark)
+<table>
+<tr>
+<td><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Habiba-Mohamed5&theme=github_dark" width="340" alt="GitHub stats" /></td>
+<td><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Habiba-Mohamed5&theme=github_dark&utcOffset=2" width="340" alt="Commits by day and hour" /></td>
+</tr>
+<tr>
+<td><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Habiba-Mohamed5&theme=github_dark" width="340" alt="Top languages by repo" /></td>
+<td><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Habiba-Mohamed5&theme=github_dark" width="340" alt="Top languages by commit" /></td>
+</tr>
+</table>
 
 ![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=Habiba-Mohamed5&theme=dark)
 
