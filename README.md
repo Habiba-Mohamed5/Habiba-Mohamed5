@@ -4,9 +4,9 @@
 
 # Habiba Mohamed
 
-**AI engineer building machine learning and LLM applications that solve real problems**
+**AI engineer building machine learning and LLM systems that reach real users**
 
-Machine learning · medical imaging · LLM applications
+BSc Artificial Intelligence, Egyptian Russian University, 2027
 
 [![Email](https://img.shields.io/badge/Email-habiba5143m@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:habiba5143m@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Habiba--Mohamed5-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Habiba-Mohamed5)
@@ -19,7 +19,7 @@ Machine learning · medical imaging · LLM applications
 
 I build AI systems and spend most of my time turning them into working products: models trained on real clinical data, computer vision for medical images, and LLM applications that do more than chat. I also build the web apps around them, so a project usually ends up as something a person can open and use, not just a notebook.
 
-I am looking for an AI internship where the models I work on reach real users.
+I build end to end: the data, the model, the interface and the deploy. That is why the projects below are live applications rather than notebooks.
 
 ### Technical skills
 
@@ -72,5 +72,5 @@ I am looking for an AI internship where the models I work on reach real users.
 ---
 
 <div align="center">
-<sub>Open to AI internships · <a href="mailto:habiba5143m@gmail.com">habiba5143m@gmail.com</a></sub>
+<sub>Open to AI engineering roles and freelance work, in Egypt and remotely · <a href="mailto:habiba5143m@gmail.com">habiba5143m@gmail.com</a></sub>
 </div>
