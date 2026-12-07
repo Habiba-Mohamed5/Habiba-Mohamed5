@@ -4,7 +4,7 @@
 
 # Habiba Mohamed
 
-**AI engineer building machine learning and LLM systems that reach real users**
+**AI engineer and full-stack developer building ML, LLM and web systems that reach real users**
 
 BSc Artificial Intelligence, Egyptian Russian University, 2027
 
@@ -19,7 +19,7 @@ BSc Artificial Intelligence, Egyptian Russian University, 2027
 
 I build AI systems and spend most of my time turning them into working products: models trained on real clinical data, computer vision for medical images, and LLM applications that do more than chat. I also build the web apps around them, so a project usually ends up as something a person can open and use, not just a notebook.
 
-I build end to end: the data, the model, the interface and the deploy. That is why the projects below are live applications rather than notebooks.
+I build end to end: the data, the model, the interface, the deploy. That is why the projects below are live applications rather than notebooks.
 
 ### Technical skills
 
