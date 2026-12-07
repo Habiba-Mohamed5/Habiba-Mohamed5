@@ -1,83 +1,76 @@
 <div align="center">
 
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="40px">
-<h1>Hi, I'm Eng. Habiba Mohamed 👩‍💻</h1>
-<p>✨ Full-Stack Developer | Flutter Enthusiast | Freelancer | AI Bachelor's degree</p>
+<img src="https://github.com/Habiba-Mohamed5.png" width="140" alt="Habiba Mohamed" />
 
-![Profile Views](https://komarev.com/ghpvc/?username=Habiba-Mohamed5&style=flat&color=orange&label=PROFILE+VIEWS)
-![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=Habiba-Mohamed5)
+# Habiba Mohamed
 
-<a href="mailto:habiba5143m@gmail.com">📰 Email</a> •
-<a href="https://www.linkedin.com/in/habiba-mohamed-88901328a">🔗 LinkedIn</a>
+**AI student building machine learning and LLM applications that solve real problems**
+
+Final-year BSc Artificial Intelligence, Egyptian Russian University · graduating 2027
+
+[![Email](https://img.shields.io/badge/Email-habiba5143m@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:habiba5143m@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Habiba--Mohamed5-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Habiba-Mohamed5)
 
 </div>
 
 ---
 
-### 💻 Tech Stack
+### About me
 
-**Front-End**
-> ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat&logo=bootstrap&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
+I study artificial intelligence and spend most of my time turning it into working products: models trained on real clinical data, computer vision for medical images, and LLM applications that do more than chat. I also build the web apps around them, so a project usually ends up as something a person can open and use, not just a notebook.
 
-**Back-End**
-> ![NodeJS](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![ExpressJS](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
+I am in my final year now, and I am looking for an AI internship where the models I work on reach real users.
 
-**Databases & DevOps**
-> ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-ffca28?style=flat&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+### Technical skills
 
-**Mobile & UI/UX**
-> ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-![Adobe XD](https://img.shields.io/badge/AdobeXD-FF61F6?style=flat&logo=adobe-xd&logoColor=white)
+**Languages**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
 
-**AI & Data**
-> ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/Numpy-013243?style=flat&logo=numpy&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat&logo=mathworks&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+**Machine learning**
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
----
+**Web and APIs**
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white)
 
-### ✨ About Me
+**LLM applications**
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logoColor=white)
+![Chroma](https://img.shields.io/badge/Chroma-FF6B6B?style=flat-square&logoColor=white)
 
-- 💪 Passionate about building elegant web & mobile apps
-- 🧠 Always exploring the world of AI and tech
-- 😊 Enjoy solving problems and learning new things
-- 🤍 Interested in freelance, internships, and teamwork
+### Selected projects
 
----
+- **Thyroid Disease Classification Engine** — XGBoost on clinical and laboratory data with SMOTE for class imbalance, **98.16% test accuracy**, wrapped in a Gradio interface for live predictions. [Code](https://github.com/Habiba-Mohamed5/-Thyroid-Disease-Classification-Engine-)
+- **Writer Identification System** — a CNN in PyTorch Lightning that identifies a writer from handwriting samples, with a GUI for real-time inference. [Code](https://github.com/Habiba-Mohamed5/Writer-Identification-System)
+- **AstroVitals** — an offline-first AI flight surgeon and bio-digital twin for astronaut health monitoring, built for NASA Space Apps 2026. [Code](https://github.com/Habiba-Mohamed5/Nasa) · [Live](https://nasa2027.vercel.app)
+- **DermScan AI** — skin lesion analysis in the browser with a CNN and TensorFlow.js, built as a real web app rather than a demo notebook. [Code](https://github.com/Habiba-Mohamed5/dermscan-ai---skin-lesion-analysis)
+- **Flame in Freefall** — AI fire-safety insights built on NASA microgravity fire data, NASA Space Apps 2026. [Code](https://github.com/Habiba-Mohamed5/Nasa_f)
+- **Graduation project, in progress** — a smart marketing platform that turns a product video into campaign visuals, a content plan and a ready-to-run campaign.
 
-### 📊 GitHub Stats
+### Competitions
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Habiba-Mohamed5&layout=compact&theme=default)](https://github.com/Habiba-Mohamed5)
+- 🥇 First place, AI Clinical Decision Support hackathon (CardioOS), Creativa / Orange Digital Center
+- 🥈 National silver medal, Huawei ICT Competition
+- 🚀 Participant, NASA Space Apps Challenge 2026, two projects
 
-[![Habiba's GitHub stats](https://github-readme-stats.vercel.app/api?username=Habiba-Mohamed5&show_icons=true&theme=default)](https://github.com/Habiba-Mohamed5)
+### Education
+
+**BSc Artificial Intelligence**, Egyptian Russian University — final year, expected 2027
+
+### GitHub
+
+![Profile summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Habiba-Mohamed5&theme=default)
 
 ---
-
-### 🚀 Let's Build Something Great!
 
 <div align="center">
-  <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="300"/>
+<sub>Open to AI internships · <a href="mailto:habiba5143m@gmail.com">habiba5143m@gmail.com</a></sub>
 </div>
-
