@@ -14,7 +14,7 @@ AI engineer and full-stack developer
 
 I build software end to end: the data, the model, the interface and the deploy. Most of my work is machine learning and LLM systems for clinical and medical data, and the web applications around them, so a project usually ends up as something a person can open and use rather than a notebook.
 
-I took first place at the AI Clinical Decision Support hackathon with CardioOS, a cardiovascular disease detection system. I have shipped a thyroid disease classifier at 98.16% accuracy, a U-Net brain tumour segmentation model, a writer identification system, two NASA Space Apps projects, and client websites including Shopify stores.
+I took first place at the AI Clinical Decision Support Lite Hackathon with CardioOS, a clinical decision-support application that answers treatment questions from WHO hypertension guidance. I have shipped a thyroid disease classifier at 98.16% accuracy, a U-Net brain tumour segmentation model, a writer identification system, two NASA Space Apps projects, and client websites including Shopify stores.
 
 ## Technical Skills
 
@@ -51,7 +51,7 @@ I took first place at the AI Clinical Decision Support hackathon with CardioOS, 
 
 ## Projects
 
-- **CardioOS** - cardiovascular disease detection, first place at the AI Clinical Decision Support hackathon
+- **CardioOS** - clinical decision-support app that answers hypertension treatment questions from WHO guidance, first place at the AI Clinical Decision Support Lite Hackathon
 - **Thyroid Disease Classification Engine** - thyroid disease classification, 98.16% accuracy
 - **Brain Tumour Segmentation** - U-Net segmentation, Dice 0.72 and IoU 0.57 with 1.95M parameters
 - **Writer Identification** - writer identification from handwriting samples
@@ -65,7 +65,7 @@ I took first place at the AI Clinical Decision Support hackathon with CardioOS, 
 
 ## Competitions and Hackathons
 
-- **CardioOS** - first place, AI Clinical Decision Support hackathon
+- **CardioOS** - first place, AI Clinical Decision Support Lite Hackathon
 - **NASA Space Apps Challenge** - participant
 
 ## Education
