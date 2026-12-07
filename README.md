@@ -76,10 +76,18 @@ Bachelor of Artificial Intelligence, Egyptian Russian University, expected 2027
 
 <div align="center">
 
-![GitHub profile summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Habiba-Mohamed5&theme=github_dark)
+![Contributions in the last year](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Habiba-Mohamed5&theme=github_dark)
 
-![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Habiba-Mohamed5&theme=github_dark)
+![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Habiba-Mohamed5&theme=github_dark)
+
+![Commits by day and hour](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Habiba-Mohamed5&theme=github_dark&utcOffset=2)
+
+![Top languages by repo](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Habiba-Mohamed5&theme=github_dark)
+
+![Top languages by commit](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Habiba-Mohamed5&theme=github_dark)
 
 ![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=Habiba-Mohamed5&theme=dark)
+
+![Profile views](https://komarev.com/ghpvc/?username=Habiba-Mohamed5&style=flat-square&color=blue)
 
 </div>
