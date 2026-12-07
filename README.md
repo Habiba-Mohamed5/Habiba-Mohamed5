@@ -1,12 +1,12 @@
-<div align="center">
 
-<img src="https://github.com/Habiba-Mohamed5.png" width="120" alt="Habiba Mohamed" />
+
+ 
 
 # Habiba Mohamed
 
 AI engineer and full-stack developer
 
-</div>
+ 
 
 ---
 
@@ -14,7 +14,7 @@ AI engineer and full-stack developer
 
 I build software end to end: the data, the model, the interface and the deploy. Most of my work is machine learning and LLM systems for clinical and medical data, and the web applications around them, so a project usually ends up as something a person can open and use rather than a notebook.
 
-I took first place at the AI Clinical Decision Support Lite Hackathon with CardioOS, a clinical decision-support application that answers treatment questions from WHO hypertension guidance. I have shipped a thyroid disease classifier at 98.16% accuracy, a U-Net brain tumour segmentation model, a writer identification system, two NASA Space Apps projects, and client websites including Shopify stores.
+I built CardioOS for the AI Clinical Decision Support Lite Hackathon: a clinical decision-support application that answers treatment questions from WHO hypertension guidance. I have shipped a thyroid disease classifier at 98.16% accuracy, a U-Net brain tumour segmentation model, a writer identification system, two NASA Space Apps projects, and client websites including Shopify stores.
 
 ## Technical Skills
 
@@ -48,10 +48,9 @@ I took first place at the AI Clinical Decision Support Lite Hackathon with Cardi
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-
 ## Projects
 
-- **CardioOS** - clinical decision-support app that answers hypertension treatment questions from WHO guidance, first place at the AI Clinical Decision Support Lite Hackathon
+- **CardioOS** - clinical decision-support app that answers hypertension treatment questions from WHO guidance — built for the AI Clinical Decision Support Lite Hackathon
 - **Thyroid Disease Classification Engine** - thyroid disease classification, 98.16% accuracy
 - **Brain Tumour Segmentation** - U-Net segmentation, Dice 0.72 and IoU 0.57 with 1.95M parameters
 - **Writer Identification** - writer identification from handwriting samples
@@ -62,10 +61,9 @@ I took first place at the AI Clinical Decision Support Lite Hackathon with Cardi
 - **Parabank QA Testing** - automated test suite
 - **Shopify and custom-coded client websites** - stores and sites built for clients
 
-
 ## Competitions and Hackathons
 
-- **CardioOS** - first place, AI Clinical Decision Support Lite Hackathon
+- **CardioOS** — built for the AI Clinical Decision Support Lite Hackathon
 - **NASA Space Apps Challenge** - participant
 
 ## Education
@@ -74,23 +72,23 @@ Bachelor of Artificial Intelligence, Egyptian Russian University, expected 2027
 
 ## GitHub stats
 
-<div align="center">
+ 
 
 ![Contributions in the last year](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Habiba-Mohamed5&theme=github_dark)
 
-<table>
-<tr>
-<td><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Habiba-Mohamed5&theme=github_dark" width="340" alt="GitHub stats" /></td>
-<td><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Habiba-Mohamed5&theme=github_dark&utcOffset=2" width="340" alt="Commits by day and hour" /></td>
-</tr>
-<tr>
-<td><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Habiba-Mohamed5&theme=github_dark" width="340" alt="Top languages by repo" /></td>
-<td><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Habiba-Mohamed5&theme=github_dark" width="340" alt="Top languages by commit" /></td>
-</tr>
-</table>
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
 
 ![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=Habiba-Mohamed5&theme=dark)
 
 ![Profile views](https://komarev.com/ghpvc/?username=Habiba-Mohamed5&style=flat-square&color=blue)
 
-</div>
+ 
