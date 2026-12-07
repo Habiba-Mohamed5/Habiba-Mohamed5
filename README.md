@@ -4,9 +4,9 @@
 
 # Habiba Mohamed
 
-**AI student building machine learning and LLM applications that solve real problems**
+**AI engineer building machine learning and LLM applications that solve real problems**
 
-Final-year BSc Artificial Intelligence, Egyptian Russian University · graduating 2027
+Machine learning · medical imaging · LLM applications
 
 [![Email](https://img.shields.io/badge/Email-habiba5143m@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:habiba5143m@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Habiba--Mohamed5-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Habiba-Mohamed5)
@@ -17,9 +17,9 @@ Final-year BSc Artificial Intelligence, Egyptian Russian University · graduatin
 
 ### About me
 
-I study artificial intelligence and spend most of my time turning it into working products: models trained on real clinical data, computer vision for medical images, and LLM applications that do more than chat. I also build the web apps around them, so a project usually ends up as something a person can open and use, not just a notebook.
+I build AI systems and spend most of my time turning them into working products: models trained on real clinical data, computer vision for medical images, and LLM applications that do more than chat. I also build the web apps around them, so a project usually ends up as something a person can open and use, not just a notebook.
 
-I am in my final year now, and I am looking for an AI internship where the models I work on reach real users.
+I am looking for an AI internship where the models I work on reach real users.
 
 ### Technical skills
 
@@ -63,7 +63,7 @@ I am in my final year now, and I am looking for an AI internship where the model
 
 ### Education
 
-**BSc Artificial Intelligence**, Egyptian Russian University — final year, expected 2027
+**BSc Artificial Intelligence**, Egyptian Russian University — expected 2027
 
 ### GitHub
 
