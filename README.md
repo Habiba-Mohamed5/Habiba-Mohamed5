@@ -14,7 +14,7 @@ AI engineer and full-stack developer
 
 I build software end to end: the data, the model, the interface and the deploy. Most of my work is machine learning and LLM systems for clinical and medical data, and the web applications around them, so a project usually ends up as something a person can open and use rather than a notebook.
 
-I built CardioOS for the AI Clinical Decision Support Lite Hackathon: a clinical decision-support application that answers treatment questions from WHO hypertension guidance. I have shipped a thyroid disease classifier at 98.16% accuracy, a U-Net brain tumour segmentation model, a writer identification system, two NASA Space Apps projects, and client websites including Shopify stores.
+I built CardioOS for the AI Clinical Decision Support Lite Hackathon, where it took first place: a clinical decision-support application that answers treatment questions from WHO hypertension guidance. I have shipped a thyroid disease classifier at 98.16% accuracy, a U-Net brain tumour segmentation model, a writer identification system, two NASA Space Apps projects, and client websites including Shopify stores.
 
 ## Technical Skills
 
@@ -50,7 +50,7 @@ I built CardioOS for the AI Clinical Decision Support Lite Hackathon: a clinical
 
 ## Projects
 
-- **CardioOS** - clinical decision-support app that answers hypertension treatment questions from WHO guidance — built for the AI Clinical Decision Support Lite Hackathon
+- **CardioOS** - clinical decision-support app that answers hypertension treatment questions from WHO guidance — built for the AI Clinical Decision Support Lite Hackathon, first place
 - **Thyroid Disease Classification Engine** - thyroid disease classification, 98.16% accuracy
 - **Brain Tumour Segmentation** - U-Net segmentation, Dice 0.72 and IoU 0.57 with 1.95M parameters
 - **Writer Identification** - writer identification from handwriting samples
@@ -63,7 +63,7 @@ I built CardioOS for the AI Clinical Decision Support Lite Hackathon: a clinical
 
 ## Competitions and Hackathons
 
-- **CardioOS** — built for the AI Clinical Decision Support Lite Hackathon
+- **CardioOS** — first place, AI Clinical Decision Support Lite Hackathon
 - **NASA Space Apps Challenge** - participant
 
 ## Education
