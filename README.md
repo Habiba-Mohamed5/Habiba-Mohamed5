@@ -54,7 +54,7 @@ I am in my final year of a BSc in Artificial Intelligence at the Egyptian Russia
 
 ### Clinical and medical AI
 
-- **[CardioOS](https://github.com/Habiba-Mohamed5/CardioOS)** — clinical decision support that answers hypertension treatment questions from WHO guidance, citing document, section and page. First place, AI Clinical Decision Support Lite Hackathon. [Live app](https://cardioos-api.habiba235183.workers.dev).
+- **[CardioOS](https://github.com/Habiba-Mohamed5/CardioOS-App)** — clinical decision support that answers hypertension treatment questions from WHO guidance, citing document, section and page. First place, AI Clinical Decision Support Lite Hackathon. [Live app](https://cardioos-api.habiba235183.workers.dev).
 - **[clinic](https://github.com/Habiba-Mohamed5/clinic)** — the retrieval pipeline underneath it, built as four days of work: document ingestion, retrieval tuning, grounded generation and a safety evaluation.
 - **[glandverdict](https://github.com/Habiba-Mohamed5/glandverdict)** — thyroid disease classifier, 98.16% test accuracy, ahead of logistic regression, SVM and random forest on the same split. [Live demo](https://huggingface.co/spaces/habiba-mohamed5/thyroid-disease-classifier).
 - **[Brain Tumour Segmentation](https://github.com/Habiba-Mohamed5/BraTS21-Brain-Tumor-Segmentation-AI)** — U-Net segmentation on BraTS, Dice 0.72 and IoU 0.57 with 1.95M parameters. Team project with Nada Hossam and others; my part was the data, the training and the website.
